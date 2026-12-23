@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="" method="post">
+        <p>
+            <label for="i_estado">Estado</label>
+            <select name="estado" id="i_estado">
+
+
+                <option value="" selected>Escolha</option>
+                <optgroup label="Região Sudeste">
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="SP" selected>São Paulo</option>
+                </optgroup>
+
+
+                <optgroup label="Região Nordeste">
+                    <option value="MA">Maranhão</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                </optgroup>
+            </select>
+        </p>
+
+
+        <p>
+            <label for="i_prof">Profissão</label>
+            <input type="text" name="prof" id="i_prof" list="lista_prof">
+            <datalist id="lista_prof">
+                <option>Administrador</option>
+                <option >Contabilista</option>
+                <option>Desenvolvedor</option>
+            </datalist>
+        </p>
+
+        <p>
+            <label for="i_mensagem">Mensagem</label>
+            <textarea name="msg" id="i_mensagem" cols="3" rows="10"></textarea>
+        </p>
+
+
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
+    </form>
+</body>
+</html>
