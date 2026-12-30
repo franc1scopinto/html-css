@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="" method="get">
+
+        <p>
+            <label for="i_ano">Em que ano você nasceu?</label>
+            <input type="number" name="ano" id="i_ano" min="2000" max="2026" value="2000" oninput="calIdade()">
+        </p>
+
+        <p>
+            <label for="idade">sua idade:</label>
+            <output id="idade">26</output>
+        </p>
+
+
+
+
+        <p>
+            <button type="reset">Limpar</button>
+            <button type="submit">Enviar</button>
+        </p>
+    </form>
+
+
+
+    <script>
+
+        function calIdade(){
+            let atual= new Date().getFullYear()
+
+            idade.innerHTML=Number(atual)-Number(i_ano.value)
+        }
+    </script>
+</body>
+</html>

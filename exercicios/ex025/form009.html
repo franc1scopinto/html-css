@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="" method="get">
+        <p>
+            <label for="i_num">Número:</label>
+            <input type="range" name="numero" id="i_num" max="10" value="1" oninput="i_val.innerHTML=Number(i_num.value)">
+
+            <output id="i_val">1</output>
+        </p>
+
+
+
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
+    </form>
+</body>
+</html>

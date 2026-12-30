@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="" method="get">
+
+        <p>
+            <label for="i_num1">Número 1:</label>
+            <input type="number" name="n1" id="i_num1" min="0" max="50" required oninput="i_soma.innerHTML=Number(i_num1.value) + Number(i_num2.value)">
+        </p>
+
+        <p>
+            <label for="i_num2">Número 2:</label>
+            <input type="number" name="n2" id="i_num2" min="0" max="100" required oninput="i_soma.innerHTML=Number(i_num1.value) + Number(i_num2.value)">
+        </p>
+
+        <p>
+            <label for="i_soma">Soma:</label>
+            <output id="i_soma">
+                0
+            </output>
+        </p>
+
+
+
+
+
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
+    </form>
+</body>
+</html>
